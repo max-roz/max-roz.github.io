@@ -2,7 +2,7 @@
       "relation": ["delegate_permission/common.handle_all_urls"],
       "target": {
         "namespace": "android_app",
-        "package_name": "io.github.max_roz.suomitreeni",
+        "package_name": "io.github.max_roz.twa",
         "sha256_cert_fingerprints": ["AA:0E:78:80:95:69:81:E4:88:1D:D4:E8:CC:55:B5:90:B1:7A:E6:8D:58:D8:5C:82:94:D0:09:D5:C7:E1:EB:BD"]
       }
     }]
